@@ -10,7 +10,7 @@ A project funded through USAID’s “Combating Zika and Future Threats: A Grand
 
 **Solution:** ISID, along with Imperial College London, HealthMap, and Healthsites.io, will develop and deploy a user-friendly tool to estimate and visualize risks posed by outbreak events reported on ProMED to the rest of the world by combining multiple data streams into a single probabilistic framework. Developed for one pathogen and focusing on one geographic region, the prototype will be designed to be rapidly scalable by extending it to pathogens of significance to humans and animals on a global scale. The system will inform public health experts, health care workers, and the public of the risks of an outbreak spreading, and will aid government and non-governmental decision makers globally in allocating resources and preparing for the possible importation of an infectious disease threat to their country or region.
 
-[Regional contacts](https://docs.google.com/a/konektaz.info/spreadsheets/d/1_J6OgregBVXZ1Yhkav856H55UKuaoZrdFbucbqPHNvE/edit?usp=sharing)
+[Country contacts](https://docs.google.com/a/konektaz.info/spreadsheets/d/1_J6OgregBVXZ1Yhkav856H55UKuaoZrdFbucbqPHNvE/edit?usp=sharing)
 
 [health capacity and governance indices]
 (https://docs.google.com/spreadsheets/d/1Zi5VZU1quW1DfhrLg2oFQ7WNr-qHv0i4BqY1NPLFboU/edit?usp=sharing)
