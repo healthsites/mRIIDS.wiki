@@ -3,7 +3,6 @@
 ![logos](https://cloud.githubusercontent.com/assets/38838/22032973/eed22fae-dce6-11e6-9337-40e575998e02.png)
 
 User-friendly Tool Mapping the Risks of Outbreak Events Spreading
-A project funded through USAID’s “Combating Zika and Future Threats: A Grand Challenge for Development” program
 
 ## Project summary
 **Problem:** In our increasingly interconnected world, it is crucial to understand the risk of an outbreak originating in humans or animals in one country or region and then spreading to the rest of the world. This has been done in the past for specific pathogens, but there is no automated probabilistic framework that allows real-time mapping of the risk of exportation of an outbreak event from country X to any other country Y.
