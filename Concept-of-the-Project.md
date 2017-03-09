@@ -19,10 +19,8 @@ Rapid recognition and response to potential pandemics and emerging diseases have
 <div align="justify"> 
 To address these issues, the International Society for Infectious Diseases (ISID) through its program ProMED along with project partners the Imperial College London, HealthMap, and HealthSites.io, propose to develop a user friendly tool to estimate and visualize the risk of international disease spread posed by outbreak events in real time. Developed for one pathogen with focus on one geographic region, the prototype will be designed to be rapidly scalable by extending it to a group of pathogens with similar transmissibility and, over time, to an increasing number of pathogens of significance to humans and animals on a global scale. We will use outbreak information reported by ProMED combined with multiple other data streams into a single methodological framework. In a given location, the risk of disease spread from a local or distant source depends on a number of factors: 1) the initial number of cases, 2) the transmissibility of the pathogen, 3) the connectivity between areas, 4) the susceptibility of the populations at risk, and 5) the quality of the local health systems. Multiple free and openly accessible data sources exist that can provide information to quantify these drivers; the tool we propose to build will integrate several of these resources (data streams) to quantify spatial heterogeneity in the risk of disease spread and provide, for a given country, an assessment of where this risk comes from (Figure 1).
 </div>
-<div align="justify"> 
 
 ![schematic](https://cloud.githubusercontent.com/assets/13199244/23755167/6112e276-04d7-11e7-87be-5558c075361f.png)
-</div>
 
 <div align="center"> 
 **Figure 1:** Schematic overview of the proposed tool including data streams 1 to 5.
@@ -135,14 +133,13 @@ WP-3 will involve engaging with end-users, ensuring close collaborations and cap
 </div>
 
 # Sustainability
-</div>
 <div align="justify"> 
 Once developed, tested, and automated, the system will be ready to scale to include other pathogens of international concern and expand to other regions of the world. Data on new, emerging disease threats and variables can then be added in real-time by ProMED staff located in Brookline, MA and ProMED’s 45 subject matter experts around the globe as new outbreaks evolve. HealthMap currently provides regular maintenance to its own website and the collaborative sections of the ProMED website. The HealthMap team will ensure that the visualization platform is regularly maintained without significant additional effort. Teams involved in this project are committed to making data generated through this system available open access – as ProMED has successfully done with its outbreak reporting data for more than 20 years.
 </div>
 
 # Team capacity and partnerships:
 
-**ProMED / International Society for Infectious Diseases (ISID)**
+**ProMED / International Society for Infectious Diseases (ISID)** 
 Britta Lassmann, Maja Carrion, Larry Madoff
 <div align="justify"> 
 ProMED and ISID will lead the proposed project, manage administrative, and financial aspects, and provide ProMED data, data collation, and subject matter input through 57 staff including clinicians, veterinarians, microbiologists, virologists, epidemiologists, entomologists, and environmental health specialists located in 37 countries. 
