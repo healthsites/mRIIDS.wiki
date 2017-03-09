@@ -1,6 +1,7 @@
-<div align="justify"> 
 # Executive Summary
+<div align="justify"> 
 In our increasingly interconnected world, it is crucial to understand the risk of an outbreak originating in humans or animals in one country/region and then spreading to the rest of the world (Goubar et al. 2009, Bogoch et al. 2014). We propose to develop a general automated framework that allows real-time mapping of the risk of exportation of an outbreak event from one country to another. Our visualization tool will, in accordance with the Global Health Security Agenda, strengthen the global capacity to prepare for and prevent the next pandemic.
+</div>
 
 # Problem Statement
 Pandemics and emerging diseases cause catastrophic morbidity, mortality, and economic hardship and may occur at any time. Increasing globalization of commerce, finance, production, and services has fostered rapid global movement of people, animals, plants, food, and feed. With the transportation of people and goods comes the widespread dispersion of pathogens that cause infectious diseases and the vectors that may spread them. Outbreaks that begin in the most remote parts of the world now spread swiftly to urban centers in countries far away with dangerous, global consequences.
@@ -138,5 +139,5 @@ Many countries in which ProMED works have fragile government structures. This ri
 * WHO Ebola Response Team. Ebola Virus Disease in West Africa - The First 9 Months of the Epidemic and Forward Projections, New England Journal of Medicine 2014  
 * WHO Ebola Response Team. 5, Ebola epidemic after one year - slowing but not yet under control, New England Journal of Medicine 2015
 
-</div>
+
 
