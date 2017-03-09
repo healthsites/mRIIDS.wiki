@@ -63,7 +63,7 @@ WP-2 will be mainly led by Imperial College and HealthMap and will focus on grad
 WP-3 will involve engaging with end-users, ensuring close collaborations and capacity building between the partners involved, and promoting the tool to both fellow researchers, public health agencies and other stakeholders. In particular, we will plan an initial consultation with end-users to refine the tool features, test the visualization tool and website integration with virtual user focus groups and then present the outcome at the end of the project. 
 
 ![fig2](https://cloud.githubusercontent.com/assets/13199244/23756171/b8b28448-04da-11e7-9849-4df26ed292c1.jpg)
-**Figure 2: **Timeline of the project.
+**Figure 2:** Timeline of the project.
 
 # Sustainability
 Once developed, tested, and automated, the system will be ready to scale to include other pathogens of international concern and expand to other regions of the world. Data on new, emerging disease threats and variables can then be added in real-time by ProMED staff located in Brookline, MA and ProMED’s 45 subject matter experts around the globe as new outbreaks evolve. HealthMap currently provides regular maintenance to its own website and the collaborative sections of the ProMED website. The HealthMap team will ensure that the visualization platform is regularly maintained without significant additional effort. Teams involved in this project are committed to making data generated through this system available open access – as ProMED has successfully done with its outbreak reporting data for more than 20 years.
