@@ -18,8 +18,8 @@ Rapid recognition and response to potential pandemics and emerging diseases have
 </div>
 <div align="justify"> 
 To address these issues, the International Society for Infectious Diseases (ISID) through its program ProMED along with project partners the Imperial College London, HealthMap, and HealthSites.io, propose to develop a user friendly tool to estimate and visualize the risk of international disease spread posed by outbreak events in real time. Developed for one pathogen with focus on one geographic region, the prototype will be designed to be rapidly scalable by extending it to a group of pathogens with similar transmissibility and, over time, to an increasing number of pathogens of significance to humans and animals on a global scale. We will use outbreak information reported by ProMED combined with multiple other data streams into a single methodological framework. In a given location, the risk of disease spread from a local or distant source depends on a number of factors: 1) the initial number of cases, 2) the transmissibility of the pathogen, 3) the connectivity between areas, 4) the susceptibility of the populations at risk, and 5) the quality of the local health systems. Multiple free and openly accessible data sources exist that can provide information to quantify these drivers; the tool we propose to build will integrate several of these resources (data streams) to quantify spatial heterogeneity in the risk of disease spread and provide, for a given country, an assessment of where this risk comes from (Figure 1).
-</div>
 
+</div>
 
 ![schematic](https://cloud.githubusercontent.com/assets/13199244/23755167/6112e276-04d7-11e7-87be-5558c075361f.png)
 </div>
