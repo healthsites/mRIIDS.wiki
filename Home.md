@@ -5,12 +5,13 @@
 User friendly tool mapping the Risks of Outbreak Events Spreading (see 
 [Presentation](https://docs.google.com/presentation/d/1fkBjSJ1YRvhNXG7L6IAiCbMXtglfL79XnFmzzNd6fKw/edit?usp=sharing))
 
-![schematic](https://cloud.githubusercontent.com/assets/13199244/23755167/6112e276-04d7-11e7-87be-5558c075361f.png)
-
 ## Project summary
 **Problem:** In our increasingly interconnected world, it is crucial to understand the risk of an outbreak originating in humans or animals in one country or region and then spreading to the rest of the world. This has been done in the past for specific pathogens, but there is no automated probabilistic framework that allows real-time mapping of the risk of exportation of an outbreak event from country X to any other country Y.
 
 **Solution:** ISID, along with Imperial College London, HealthMap, and Healthsites.io, will develop and deploy a [user-friendly](https://github.com/healthsites/International-Society-for-Infectious-Diseases/wiki/IMED-2016) tool to estimate and visualize risks posed by outbreak events reported on ProMED to the rest of the world by combining multiple data streams into a single probabilistic framework. Developed for one pathogen and focusing on one geographic region, the prototype will be designed to be rapidly scalable by extending it to pathogens of significance to humans and animals on a global scale. The system will inform public health experts, health care workers, and the public of the risks of an outbreak spreading, and will aid government and non-governmental decision makers globally in allocating resources and preparing for the possible importation of an infectious disease threat to their country or region.
+
+![schematic](https://cloud.githubusercontent.com/assets/13199244/23755167/6112e276-04d7-11e7-87be-5558c075361f.png)
+Schematic overview of the proposed tool including data streams 1 to 5.
 
 [Country contacts](https://docs.google.com/a/konektaz.info/spreadsheets/d/1_J6OgregBVXZ1Yhkav856H55UKuaoZrdFbucbqPHNvE/edit?usp=sharing)
 
