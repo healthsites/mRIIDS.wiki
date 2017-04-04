@@ -24,15 +24,16 @@ From literature reviews. Can vary across space eg with climate.
 Various models and data sources will be explored.
 
 4. Host & environment susceptibility
-Eg vaccine coverage.
-From https://www.ghsagenda.org/ and other sources
+Eg vaccine coverage. From https://www.ghsagenda.org/ and other sources
 
 5. Ability to contain the outbreak
 Eg. healthcare capacity. From healthsites.io
 
 Model outputs: Mapping the risk of disease spread
+
 A. What is the relative level of risk across space?
 Relative level of risk.
+
 B. Where does the risk come from?
 Breakdown of risk by source.
 
