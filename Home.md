@@ -13,6 +13,29 @@ User friendly tool mapping the Risks of Outbreak Events Spreading (see
 ![schematic](https://cloud.githubusercontent.com/assets/13199244/23755167/6112e276-04d7-11e7-87be-5558c075361f.png)
 Schematic overview of the proposed tool including data streams.
 
+
+1. Number of use cases over time and space
+From https://www.promedmail.org/
+
+2. Transmissibility of pathogen
+From literature reviews. Can vary across space eg with climate.
+
+3. Connectivity between locations
+Various models and data sources will be explored.
+
+4. Host & environment susceptibility
+Eg vaccine coverage.
+From https://www.ghsagenda.org/ and other sources
+
+5. Ability to contain the outbreak
+Eg. healthcare capacity. From healthsites.io
+
+Model outputs: Mapping the risk of disease spread
+A. What is the relative level of risk across space?
+Relative level of risk.
+B. Where does the risk come from?
+Breakdown of risk by source.
+
 [Country contacts](https://docs.google.com/a/konektaz.info/spreadsheets/d/1_J6OgregBVXZ1Yhkav856H55UKuaoZrdFbucbqPHNvE/edit?usp=sharing)
 
 [health capacity and governance indices](https://docs.google.com/spreadsheets/d/1Zi5VZU1quW1DfhrLg2oFQ7WNr-qHv0i4BqY1NPLFboU/edit?usp=sharing)
