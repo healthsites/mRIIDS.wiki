@@ -1,1 +1,4 @@
+[News](https://github.com/healthsites/mRIIDS/wiki/News)
 [Concept of the project](https://github.com/healthsites/mRIIDS/wiki/Concept-of-the-Project)
+[Personas](https://github.com/healthsites/mRIIDS/wiki/mRIIDS-Personas)
+[End User Meeting in Vienna](https://github.com/healthsites/mRIIDS/wiki/IMED-2016)
