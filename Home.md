@@ -1,4 +1,4 @@
-# Mapping the Risk of International Infectious Disease Spread
+# Mapping the Risk of International Infectious Disease Spread (MRIIDS)
 
 ![logos](https://cloud.githubusercontent.com/assets/38838/22032973/eed22fae-dce6-11e6-9337-40e575998e02.png)
 
