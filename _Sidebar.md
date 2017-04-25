@@ -1,1 +1,1 @@
-[Vision](..)
+[Concept of the project](https://github.com/healthsites/mRIIDS/wiki/Concept-of-the-Project)
