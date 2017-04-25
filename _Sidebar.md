@@ -1,4 +1,4 @@
-[Home] (https://github.com/healthsites/mRIIDS/wiki)
+[Home](https://github.com/healthsites/mRIIDS/wiki)
 
 [News](https://github.com/healthsites/mRIIDS/wiki/News)
 
