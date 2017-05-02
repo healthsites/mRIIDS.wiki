@@ -6,7 +6,7 @@ Sangeeta Bahtia, PhD - Imperial College London
 [Emily Cohn](https://www.linkedin.com/in/emily-cohn-031a95110/), MPH - HealthMap  
 [Anne Cori](http://www.imperial.ac.uk/people/a.cori), PhD - Imperial College London  
 [Mark Herringer](https://www.linkedin.com/in/markherringer/)- HealthSites.io  
-Mortiz Kraemer, PhD - HealthMap  
+[Mortiz Kraemer](linkedin.com/in/moritz-u-g-kraemer-4a41a995), PhD - HealthMap  
 [Britta Lassmann](http://isid.org/about/isid_staff.shtml), MD - International Society for Infectious Diseases/ProMED  
 [Larry Madoff](http://isid.org/about/isid_staff.shtml), MD - International Society for Infectious Diseases/ProMED  
 [Pierre Nouvellet](http://www.imperial.ac.uk/people/p.nouvellet), PhD - Imperial College London  
