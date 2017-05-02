@@ -2,12 +2,12 @@ The MRIIDS Team is made up of the following members:
   
 Sangeeta Bahtia, PhD - Imperial College London  
 John Brownstein, PhD - HealthMap  
-Malwina Carrion, MPH - International Society for Infectious Diseases/ProMED  
-Emily Cohn, MPH - HealthMap  
-Anne Cori, PhD - Imperial College London  
-Mark Herringer - HealthSites.io  
+[Malwina Carrion](http://isid.org/about/isid_staff.shtml), MPH - International Society for Infectious Diseases/ProMED  
+[Emily Cohn](https://www.linkedin.com/in/emily-cohn-031a95110/), MPH - HealthMap  
+[Anne Cori](http://www.imperial.ac.uk/people/a.cori), PhD - Imperial College London  
+[Mark Herringer](https://www.linkedin.com/in/markherringer/)- HealthSites.io  
 Mortiz Kraemer, PhD - HealthMap  
-Britta Lassmann, MD - International Society for Infectious Diseases/ProMED  
-Larry Madoff, MD - International Society for Infectious Diseases/ProMED  
-Pierre Nouvellet, PhD - Imperial College London  
-Nate Smith - HealthSites.io  
+[Britta Lassmann](http://isid.org/about/isid_staff.shtml), MD - International Society for Infectious Diseases/ProMED  
+[Larry Madoff](http://isid.org/about/isid_staff.shtml), MD - International Society for Infectious Diseases/ProMED  
+[Pierre Nouvellet](http://www.imperial.ac.uk/people/p.nouvellet), PhD - Imperial College London  
+ 
