@@ -8,4 +8,4 @@
 
 [End User Meeting in Vienna](https://github.com/healthsites/mRIIDS/wiki/IMED-2016)
 
-[Project team] (https://github.com/healthsites/mRIIDS/wiki/Team-Members)
+[Project team](https://github.com/healthsites/mRIIDS/wiki/Team-Members)
