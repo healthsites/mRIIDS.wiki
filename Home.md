@@ -31,12 +31,4 @@ Eg. healthcare capacity. From healthsites.io
 
 Model outputs: Mapping the risk of disease spread
 
-A. What is the relative level of risk across space?
-Relative level of risk.
-
-B. Where does the risk come from?
-Breakdown of risk by source.
-
-[Country contacts](https://docs.google.com/a/konektaz.info/spreadsheets/d/1_J6OgregBVXZ1Yhkav856H55UKuaoZrdFbucbqPHNvE/edit?usp=sharing)
-
-[health capacity and governance indices](https://docs.google.com/spreadsheets/d/1Zi5VZU1quW1DfhrLg2oFQ7WNr-qHv0i4BqY1NPLFboU/edit?usp=sharing)
+[Simple model to predict the spread of infectious disease threats](https://drive.google.com/file/d/0B5CAbAqCEH-VNWJiT2lvUDhLVFk/view?usp=sharing)
