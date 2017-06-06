@@ -14,7 +14,7 @@ User friendly tool mapping the Risks of Outbreak Events Spreading (see
 Schematic overview of the proposed tool including data streams.
 
 
-1. Number of use cases over time and space - https://www.promedmail.org/
+1. Number of use cases over time and space. From https://www.promedmail.org/
 
 2. Transmissibility of pathogen
 From literature reviews. Can vary across space for example as a result of climate.
@@ -26,6 +26,6 @@ Various models and data sources will be explored.
 For example vaccine coverage. From https://www.ghsagenda.org/ and other sources
 
 5. Ability to contain the outbreak
-Healthcare capacity of a region. From healthsites.io
+Healthcare capacity of a region. From https://healthsites.io/
 
 [Simple model to predict the spread of infectious disease threats](https://drive.google.com/file/d/0B5CAbAqCEH-VNWJiT2lvUDhLVFk/view?usp=sharing)
