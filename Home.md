@@ -28,4 +28,6 @@ For example vaccine coverage. From https://www.ghsagenda.org/ and other sources
 5. Ability to contain the outbreak
 Healthcare capacity of a region. From https://healthsites.io/
 
-[Simple model to predict the spread of infectious disease threats](https://drive.google.com/file/d/0B5CAbAqCEH-VNWJiT2lvUDhLVFk/view?usp=sharing)
+
+# Simple model to predict the spread of infectious disease threats
+[Model](https://drive.google.com/file/d/0B5CAbAqCEH-VNWJiT2lvUDhLVFk/view?usp=sharing)
