@@ -13,3 +13,5 @@ We thank all the members of our advisory board for their contributions and insig
 * [Christine Kreuder Johnson](http://www.vetmed.ucdavis.edu/faculty/results.cfm?fid=17867) VMD, PhD - EpiCenter for Disease Dynamics, School of Veterinary Medicine, University of California, Davis, CA 
 
 * Daniel Lucey M, MPH. Georgetown University O'Neill Institute Senior Scholar.  ProMED consultant. Overseas responder for Ebola, Zika, Yellow Fever, MERS, Avian Flu, SARS.
+
+* [Vincent Seaman](https://www.linkedin.com/in/vincent-seaman-9b1b367/)Deputy Director (Interim) - Strategy, Data & Analytics, Global Development Bill & Melinda Gates Foundation, University of California, Davis
