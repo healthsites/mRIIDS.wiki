@@ -18,4 +18,4 @@ We thank all the members of our advisory board for their contributions and insig
 
 * Nomita Divi - MS.Program Officer, Skoll Global Threats Fund, http://endingpandemics.org
 
-* Victoria M. Gammino, PhD, MPH, Epidemiologist, Global Immunization Division, US Centers for Disease Control and Prevention
+* Victoria M. Gammino - PhD, MPH, Epidemiologist, Global Immunization Division, US Centers for Disease Control and Prevention
