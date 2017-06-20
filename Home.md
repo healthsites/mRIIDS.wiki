@@ -30,5 +30,5 @@ Healthcare capacity of a region. From https://healthsites.io/
 
 
 # Simple model to predict the spread of infectious disease threats
-[Simple model](https://drive.google.com/file/d/0B5CAbAqCEH-VNWJiT2lvUDhLVFk/view?usp=sharing) to predict the spread of infectious disease threats and start the validation process using historical data.
+[Simple model](https://drive.google.com/file/d/0B5CAbAqCEH-VN2xpR1ZBQ1hUbGc/view?usp=sharing) to predict the spread of infectious disease threats and start the validation process using historical data.
 
