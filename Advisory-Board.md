@@ -21,3 +21,5 @@ We thank all the members of our advisory board for their contributions and insig
 * Victoria M. Gammino - PhD, MPH, Epidemiologist, Global Immunization Division, US Centers for Disease Control and Prevention
 
 * Prof. Oyewale Tomori - Virologist and former vice chancellor of Redeemer's University, Ogun State, Nigeria
+
+* Professor Andy Tatem - Director [WorldPop](http://www.worldpop.org.uk/) + [Flowminder](http://www.flowminder.org/)
