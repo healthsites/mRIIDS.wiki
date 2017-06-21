@@ -4,6 +4,8 @@
 
 User friendly tool mapping the Risks of Outbreak Events Spreading (see 
 [Presentation](https://docs.google.com/presentation/d/1fkBjSJ1YRvhNXG7L6IAiCbMXtglfL79XnFmzzNd6fKw/edit?usp=sharing))
+## Project chat
+https://gitter.im/mRIIDS/mRIIDS
 
 ## Project summary
 **Problem:** In our increasingly interconnected world, it is crucial to understand the risk of an outbreak originating in humans or animals in one country or region and then spreading to the rest of the world. This has been done in the past for specific pathogens, but there is no automated probabilistic framework that allows real-time mapping of the risk of exportation of an outbreak event from country X to any other country Y.
