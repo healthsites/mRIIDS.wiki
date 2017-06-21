@@ -32,3 +32,10 @@ Healthcare capacity of a region. From https://healthsites.io/
 # Simple model to predict the spread of infectious disease threats
 [Simple model](https://drive.google.com/file/d/0B5CAbAqCEH-VN2xpR1ZBQ1hUbGc/view?usp=sharing) to predict the spread of infectious disease threats and start the validation process using historical data.
 
+# Open data sources
+
+[WHO/World Bank Health Capacity and Governance Indicators](https://docs.google.com/spreadsheets/d/1jHrDK7Askt6mr1N1jg4VuiGfM2MCTwxUSFyrdDLZ-WY/edit?usp=sharing) (UC Davis EpiCenter-ENSCO)
+[EcoHealth Alliance flight data](https://flirt.eha.io) (Flirt)  
+[WorldPop: Open access demographic data](http://www.worldpop.org.uk) 
+
+https://docs.google.com/spreadsheets/d/1jHrDK7Askt6mr1N1jg4VuiGfM2MCTwxUSFyrdDLZ-WY/edit?usp=sharing
