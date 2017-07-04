@@ -24,16 +24,20 @@ Schematic overview of the proposed tool including data streams.
 1. Number of use cases over time and space. From https://www.promedmail.org/
 
 2. Transmissibility of pathogen
+
 From literature reviews. Can vary across space for example as a result of climate.
 
 3. Connectivity between locations
+
 Various models and data sources will be explored.
 
 4. Host & environment susceptibility
+
 For example vaccine coverage. From https://www.ghsagenda.org/ and other sources
 
 5. Ability to contain the outbreak
-Healthcare capacity of a region. From https://healthsites.io/
+
+Healthcare capacity of a region from https://healthsites.io/
 
 
 # Simple model to predict the spread of infectious disease threats
