@@ -21,7 +21,9 @@ https://gitter.im/mRIIDS/mRIIDS
 Schematic overview of the proposed tool including data streams.
 
 
-1. Number of use cases over time and space. From https://www.promedmail.org/
+1. Number of use cases over time and space. 
+
+From https://www.promedmail.org/
 
 2. Transmissibility of pathogen
 
