@@ -5,6 +5,9 @@
 User friendly tool mapping the Risks of Outbreak Events Spreading (see 
 [Presentation](https://docs.google.com/presentation/d/1fkBjSJ1YRvhNXG7L6IAiCbMXtglfL79XnFmzzNd6fKw/edit?usp=sharing))
 ## Project chat
+
+To join in the conversation please [create a Github](https://github.com/join) account.
+
 https://gitter.im/mRIIDS/mRIIDS
 
 ## Project summary
