@@ -1,10 +1,18 @@
 # LINK - Data for Malaria decision making
+
 ## About LINK
 Accurate health information is the cornerstone of effective decision-making and the reliable assessment of disease burden. Malaria control in Africa will benefit from better information, in order to target resources, sustain gains and preserve malaria control tools.
 
 https://www.linkmalaria.org/about-link/what-we-do
 
 https://www.linkmalaria.org/about-link/what-we-do/making-data-available
+
+# Information for Malaria Project (INFORM)
+
+INFORM was established as an African initiative to harness the combined effort of national malaria control programmes, researchers and other regional partners to assemble and package malaria information for evdience-based, national malaria control planning.   INFORM works with national partners and governments to build layers of data on malaria transmission and incidence, human settlement, health decision making units, vector species occurrence, seasonal rainfall metrics, health service location and current versus past intervention coverage. These multi-layered data provide a powerful decision-making platform.
+
+http://kemri-wellcome.org/news/information-for-malaria-project-inform/
+http://www.inform-malaria.org/
 
 # The Roll back Malaria program
 
