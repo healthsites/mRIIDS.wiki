@@ -12,6 +12,7 @@ https://www.linkmalaria.org/about-link/what-we-do/making-data-available
 INFORM was established as an African initiative to harness the combined effort of national malaria control programmes, researchers and other regional partners to assemble and package malaria information for evdience-based, national malaria control planning.   INFORM works with national partners and governments to build layers of data on malaria transmission and incidence, human settlement, health decision making units, vector species occurrence, seasonal rainfall metrics, health service location and current versus past intervention coverage. These multi-layered data provide a powerful decision-making platform.
 
 http://kemri-wellcome.org/news/information-for-malaria-project-inform/
+
 http://www.inform-malaria.org/
 
 # The Roll back Malaria program
