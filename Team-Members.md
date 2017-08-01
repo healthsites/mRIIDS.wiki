@@ -1,6 +1,5 @@
 The MRIIDS Team is made up of the following members:  
-  
-Bhatia Sangeeta, PhD - Imperial College London  
+[Sangeeta Bhatia](http://www.imperial.ac.uk/people/s.bhatia), PhD - Imperial College London  
 [John Brownstein](http://www.healthmap.org/about/theteam/index.php), PhD - HealthMap  
 [Maja (Malwina) Carrion](http://linkedin.com/in/majacarrion), MPH - International Society for Infectious Diseases/ProMED  
 [Emily Cohn](https://www.linkedin.com/in/emily-cohn-031a95110/), MPH - HealthMap  
