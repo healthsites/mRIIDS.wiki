@@ -21,3 +21,13 @@ http://www.inform-malaria.org/
 The RBM Partnership is the global platform for coordinated action against malaria. It mobilizes for action and resources and forges consensus among partners. The Partnership is comprised of more than 500 partners, including malaria endemic countries, their bilateral and multilateral development partners, the private sector, nongovernmental and community-based organizations, foundations, and research and academic institutions.
 
 http://www.rollbackmalaria.org/
+
+# West Africa Motorcycle Mapping
+
+Ivan Gayton and the West Africa Motorcycle Mapping team are ‘gathering and distributing Geo-specific knowledge of patient origins and the movement and behaviour of epidemics’. Knowing the patient origin, allows medical teams to quickly identify where to send outbreak response personnel. A gazetteer is being created by asking local people ..
+* What is your district?
+* What is your Chiefdom?
+* What is your section?
+Through these questions they will establish a user generated geographical index.
+
+https://africamotorcyclemapping.org/data/
