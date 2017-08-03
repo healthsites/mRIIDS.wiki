@@ -21,6 +21,7 @@ https://gitter.im/mRIIDS/mRIIDS
 Schematic overview of the proposed tool including data streams.
 
 
+
 1. Number of use cases over time and space. 
 
 From https://www.promedmail.org/
@@ -44,6 +45,9 @@ Healthcare capacity of a region from https://healthsites.io/
 
 # Simple model to predict the spread of infectious disease threats
 [Simple model](https://drive.google.com/file/d/0B5CAbAqCEH-VN2xpR1ZBQ1hUbGc/view?usp=sharing) to predict the spread of infectious disease threats and start the validation process using historical data.
+
+MRIIDS is dedicated to the design and development of an open source digital ‘risk tool’ that visually communicates the occurrence of new infectious disease outbreaks and forecasts the probability of that outbreak spreading across a region. The tool’s algorithm will be based on several data sets, to include epidemiological data (number of initial cases, transmissibility of the pathogen, shifting population metrics, etc.) as well as other data such as domestic/international travel, weather patterns, and health clinic location and capacity. The tool will focus on Ebola and Marburg viruses initially, although it is intended to scale to other diseases in future.
+We hope that by providing users with timely information on the immediate risk of infectious disease spread, we will ultimately help mitigate the catastrophic effects of outbreaks by strengthening capacity, supporting resource allocation decisions, and informing advocacy planning for public health.
 
 # Product Features (still being defined):
 
