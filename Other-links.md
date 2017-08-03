@@ -28,6 +28,7 @@ Ivan Gayton and the West Africa Motorcycle Mapping team are ‘gathering and dis
 * What is your district?
 * What is your Chiefdom?
 * What is your section?
+
 Through these questions they will establish a user generated geographical index.
 
 https://africamotorcyclemapping.org/data/
