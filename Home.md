@@ -45,6 +45,21 @@ Healthcare capacity of a region from https://healthsites.io/
 # Simple model to predict the spread of infectious disease threats
 [Simple model](https://drive.google.com/file/d/0B5CAbAqCEH-VN2xpR1ZBQ1hUbGc/view?usp=sharing) to predict the spread of infectious disease threats and start the validation process using historical data.
 
+# Product Features (still being defined):
+
+* Map interface with spatial and temporal components to show disease occurrence and forecasts
+* Epi curves at multiple scales (local, national, international)
+* Look ahead over multiple short time frames (next week, next month, etc.) to forecast uncertainty as an outbreak evolves
+* Adjust predictions by different degrees, such as a more virulent strain or less immunity among the population
+* ‘Confidence score’ to indicate strength of the forecast data
+* Access to historic trends to understand current case numbers
+* Add commentary and expert opinion
+* Share or download key information (CSV files, graphs, etc.)
+* Set email/SMS alerts
+* Open access, to promote data sharing and multinational/regional collaboration
+* Available in English, French and other languages 
+
+
 # Open data sources
 
 * [WHO/World Bank Health Capacity and Governance Indicators](https://docs.google.com/spreadsheets/d/1jHrDK7Askt6mr1N1jg4VuiGfM2MCTwxUSFyrdDLZ-WY/edit?usp=sharing) (UC Davis EpiCenter-ENSCO)
