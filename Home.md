@@ -10,7 +10,7 @@ To join in the conversation please [create a Github](https://github.com/join) ac
 
 MRIIDS is an [Open Development](http://www.timdavies.org.uk/2012/09/10/what-is-open-development/) project and we welcome the sharing of insights and data in support of Mapping the Risk of International Infectious Disease Spread.
 
-https://gitter.im/mRIIDS/mRIIDS
+Please join in the conversation [here](https://gitter.im/mRIIDS/mRIIDS)
 
 ## Project summary
 **Problem:** In our increasingly interconnected world, it is crucial to understand the risk of an outbreak originating in humans or animals in one country or region and then spreading to the rest of the world. This has been done in the past for specific pathogens, but there is no automated probabilistic framework that allows real-time mapping of the risk of exportation of an outbreak event from country X to any other country Y.
