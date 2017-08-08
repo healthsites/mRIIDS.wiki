@@ -22,7 +22,7 @@ Schematic overview of the proposed tool including data streams.
 
 
 
-1. Number of use cases over time and space. 
+1. Number of cases over time and space. 
 
 From https://www.promedmail.org/
 
