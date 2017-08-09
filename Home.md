@@ -8,7 +8,7 @@ User friendly tool mapping the Risks of Outbreak Events Spreading (see
 
 To join in the conversation please [create a Github](https://github.com/join) account.
 
-MRIIDS is an [Open Development](http://www.timdavies.org.uk/2012/09/10/what-is-open-development/) project and we welcome the sharing of insights and data in support of Mapping the Risk of International Infectious Disease Spread.
+MRIIDS is an [Open Development](http://www.timdavies.org.uk/2012/09/10/what-is-open-development/) project funded by USAID and we welcome the sharing of insights and data in support of Mapping the Risk of International Infectious Disease Spread.
 
 Please join in the conversation [here](https://gitter.im/mRIIDS/mRIIDS)
 
