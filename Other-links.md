@@ -32,3 +32,6 @@ Ivan Gayton and the West Africa Motorcycle Mapping team are ‘gathering and dis
 Through these questions they will establish a user generated geographical index.
 
 https://africamotorcyclemapping.org/data/
+
+# Healthcare Access and Quality Index
+http://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(17)30818-8.pdf
