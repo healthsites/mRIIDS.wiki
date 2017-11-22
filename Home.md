@@ -4,6 +4,11 @@
 
 User friendly tool mapping the Risks of Outbreak Events Spreading (see 
 [Presentation](https://docs.google.com/presentation/d/1fkBjSJ1YRvhNXG7L6IAiCbMXtglfL79XnFmzzNd6fKw/edit?usp=sharing))
+
+## USAID’s Bureau for Global Health - COMBATING ZIKA AND FUTURE THREATS GRAND CHALLENGE
+https://www.zikagrandchallenge.net/project/mapping-the-risk-of-international-infectious-disease-spread.html
+
+
 ## Project chat
 
 To join in the conversation please [create a Github](https://github.com/join) account.
