@@ -23,3 +23,5 @@ We thank all the members of our advisory board for their contributions and insig
 * Prof. Oyewale Tomori - Virologist and former vice chancellor of Redeemer's University, Ogun State, Nigeria
 
 * Professor Andy Tatem - Director [WorldPop](http://www.worldpop.org.uk/) + [Flowminder](http://www.flowminder.org/)
+
+* Prof. Tin Tin Myaing - Veterinary Moderator, ProMED, ISID, Former "Pro Rector" of the University of Veterinary Science, Myanmar
