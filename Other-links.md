@@ -35,3 +35,11 @@ https://africamotorcyclemapping.org/data/
 
 # Healthcare Access and Quality Index
 http://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(17)30818-8.pdf
+
+# Sites we like
+
+## PILOT VERSION for surveillance data Developed by MSF UK, Manson Unit
+http://msf-uk.github.io/MSF-Dashboard/ver_demos/cfg_dhmt-tonkolili/
+
+## Ebola Virus Disease - Predicted distribution of zoonotic niche
+https://vizhub.healthdata.org/lbd/pandemics/
