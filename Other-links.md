@@ -43,3 +43,9 @@ http://msf-uk.github.io/MSF-Dashboard/ver_demos/cfg_dhmt-tonkolili/
 
 ## Ebola Virus Disease - Predicted distribution of zoonotic niche
 https://vizhub.healthdata.org/lbd/pandemics/
+
+## Ebola Dashboard
+http://simonbjohnson.github.io/Ebola_Dashboard/
+
+## Week by Week Spread of Ebola in West Africa
+http://simonbjohnson.github.io/Ebola-Timeline-Map/
