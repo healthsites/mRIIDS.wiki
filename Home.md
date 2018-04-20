@@ -1,6 +1,6 @@
 # Mapping the Risk of International Infectious Disease Spread (MRIIDS)
 
-![group-logos](https://user-images.githubusercontent.com/38838/37145743-f806ad58-22c1-11e8-9aee-c56da1895962.png)
+![group-logos1](https://user-images.githubusercontent.com/38838/39051993-b7a006aa-44aa-11e8-85ab-3d1df0c7cbf5.png)
 
 User friendly tool mapping the Risks of Outbreak Events Spreading (see 
 [Presentation](https://docs.google.com/presentation/d/1fkBjSJ1YRvhNXG7L6IAiCbMXtglfL79XnFmzzNd6fKw/edit?usp=sharing))
