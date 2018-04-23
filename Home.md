@@ -9,6 +9,9 @@ User friendly tool mapping the Risks of Outbreak Events Spreading (see
 COMBATING ZIKA AND FUTURE THREATS GRAND CHALLENGE
 https://www.zikagrandchallenge.net/project/mapping-the-risk-of-international-infectious-disease-spread.html
 
+
+https://github.com/annecori/mRIIDSprocessData
+
 ## Minimal Viable Product
 
 [MVP](https://mriids.herokuapp.com/)
@@ -32,8 +35,6 @@ Please join in the conversation [here](https://gitter.im/mRIIDS/mRIIDS)
 ### MRIIDS model
 ![schematic](https://cloud.githubusercontent.com/assets/13199244/23755167/6112e276-04d7-11e7-87be-5558c075361f.png)
 Schematic overview of the proposed tool including data streams.
-
-https://github.com/annecori/mRIIDSprocessData
 
 1. Number of cases over time and space. 
 
