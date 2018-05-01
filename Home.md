@@ -12,6 +12,9 @@ https://www.zikagrandchallenge.net/project/mapping-the-risk-of-international-inf
 
 https://github.com/annecori/mRIIDSprocessData
 
+## MRIIDS product vision
+[Mapping the Risk of International Infectious Disease Spread](https://drive.google.com/file/d/0B5CAbAqCEH-VZXJwSXJqYlZDdWM/view?usp=sharing)
+
 ## Minimal Viable Product
 
 [MVP](https://mriids.herokuapp.com/)
