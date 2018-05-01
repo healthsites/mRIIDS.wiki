@@ -36,23 +36,23 @@ Please join in the conversation [here](https://gitter.im/mRIIDS/mRIIDS)
 ![schematic](https://cloud.githubusercontent.com/assets/13199244/23755167/6112e276-04d7-11e7-87be-5558c075361f.png)
 Schematic overview of the proposed tool including data streams.
 
-1. Number of cases over time and space. 
+## 1. Number of cases over time and space. 
 
 From https://www.promedmail.org/
 
-2. Transmissibility of pathogen
+## 2. Transmissibility of pathogen
 
 From literature reviews. Can vary across space for example as a result of climate.
 
-3. Connectivity between locations
+## 3. Connectivity between locations
 
 Various models and data sources will be explored.
 
-4. Host & environment susceptibility
+## 4. Host & environment susceptibility
 
 For example vaccine coverage. From https://www.ghsagenda.org/ and other sources
 
-5. Ability to contain the outbreak
+## 5. Ability to contain the outbreak
 
 Healthcare capacity of a region from https://healthsites.io/
 
